@@ -1,29 +1,62 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TabKeep Privacy Policy</title>
-<style>body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.6;color:#222}h1{font-size:1.6em}h2{font-size:1.1em;margin-top:1.5em}.meta{color:#666;font-size:.9em}</style>
-</head>
+<meta name="referrer" content="no-referrer">
+<title>TabKeep Privacy Policy · 隐私政策</title>
+<style>
+:root{color-scheme:light dark;--text:#183830;--green:#006d59;--pale:#eff8f4;--bg:#fff;--muted:#4f655f;--rule:#d7e6df}
+@media(prefers-color-scheme:dark){:root{--text:#ebf4ef;--green:#82debd;--pale:#16362e;--bg:#0e211d;--muted:#b0c4bd;--rule:#2e4c43}}
+*{box-sizing:border-box}body{margin:0;color:var(--text);background:var(--bg);font:16px/1.72 system-ui,"Microsoft YaHei",sans-serif}
+main{margin:auto;max-width:790px;padding:32px 24px 80px}a{color:var(--green);text-underline-offset:3px}header{display:flex;align-items:center;justify-content:space-between;gap:14px;font-size:15px;padding-bottom:20px;border-bottom:1px solid var(--rule)}
+header strong{font-size:21px;color:var(--green)}h1{font-size:clamp(29px,5vw,40px);letter-spacing:-.035em;line-height:1.16;margin:36px 0 6px}h2{font-size:20px;line-height:1.45;margin:28px 0 7px}p{margin:.35em 0 1em}aside{background:var(--pale);border-left:3px solid var(--green);padding:16px 20px;margin:20px 0;border-radius:0 9px 9px 0}article{margin:0 0 46px}small{color:var(--muted)}hr{border:0;border-top:1px solid var(--rule)}nav{display:flex;gap:15px}footer{font-size:14px}
+</style></head>
 <body>
+<main>
+<header><strong>TabKeep</strong><nav aria-label="Language"><a href="#en">English</a><a href="#zh" lang="zh-CN">简体中文</a></nav></header>
+<article id="en">
 <h1>TabKeep Privacy Policy</h1>
-<p class="meta">Effective date: November 17, 2026. Contact: yjfos123@gmail.com</p>
-<p>TabKeep is a browser extension that saves your open tabs into searchable lists with automatic local backups. This policy explains what it does — and does not do — with your data.</p>
-<h2>1. We collect nothing.</h2>
-<p>TabKeep does not collect, store, or transmit any personal data or browsing history. Your saved lists, snapshots, and settings are stored only in your browser&rsquo;s local storage on your own device.</p>
-<h2>2. No account, no tracking.</h2>
-<p>No sign-up is required for local features. There is no analytics SDK, no advertising, and no third-party tracker in the extension.</p>
-<h2>3. License activation is offline.</h2>
-<p>A Pro license code is verified locally inside the extension. No license data is sent to any server.</p>
-<h2>4. Optional features that touch the network, only when you ask.</h2>
-<p>Dead-link checking fetches a URL only when you trigger a check for it; bookmark import reads your bookmarks only when you import them. Neither sends data to us.</p>
-<h2>5. Future cloud sync (not in v0.1.3)</h2>
-<p>Cloud sync will be optional and off by default. This policy will be updated before sync ships, and the paid-tier promise stands: if Pro lapses, saved lists and backups remain readable &mdash; sync simply stops adding new synced copies.</p>
-<h2>6. Children.</h2>
-<p>The extension is a productivity tool and is not directed at children under 13.</p>
-<h2>7. Changes.</h2>
-<p>If this policy changes, the new version will replace this text at the same URL and the extension&rsquo;s store listing will be updated.</p>
-<p class="meta">TabKeep is not affiliated with OneTab. &ldquo;OneTab import&rdquo; means it can read lists exported from OneTab.</p>
-</body>
-</html>
+<small>For TabKeep 1.0.1 / 1.0.2 · Last revised 27 December 2026</small>
+<aside>Your tab library stays on your device. Saving, searching, categorizing and restoring tabs do not require an account. Online license activation, order lookup and public sharing are optional. They contact api.yjfos.cc as described below.</aside>
+<h2>What stays on this device</h2>
+<p>TabKeep uses your open tabs, window and group information to save and restore projects. It keeps saved titles, URLs, notes, snapshots, preferences, reminders, rules and usage counters in the browser profile. These local counts include saves, restored tabs and skipped duplicates. If enabled, idle archiving checks when a tab was last accessed. The extension does not send usage statistics to us. It contains no advertising or third-party analytics. This version does not offer cloud sync or AI organization.</p>
+<p>If you permit bookmark import, TabKeep reads the bookmarks you import. If you permit notifications, reading reminders may appear on your desktop. Optional downloads create backup files on your computer. These files can contain private URLs and notes. Keep them somewhere safe.</p>
+<h2>Purchases and online license verification</h2>
+<p>Opening a purchase link starts checkout with our service and PayPal. PayPal handles the payment details under its own privacy policy. The order service records order identifiers, payer email, product, plan, purchase information and issued license details for fulfillment, support and recovery. TabKeep does not ask you to enter card details in the extension.</p>
+<p>If you choose online activation, TabKeep sends your activation code to api.yjfos.cc. The service maintains a license identifier, plan, status and activation timestamps. The extension stores the code and session token locally and uses them to recheck access, usually once a day. Token renewal and annual access checks can send the code again. License requests do not include tab titles, URLs or saved projects. Existing offline activations are not automatically submitted when you update.</p>
+<p>Order lookup sends the payer email and order ID you provide. The extension does not save these two fields. Removing an online activation from this device stops its periodic checks and removes the local license credentials. It does not cancel a sale or delete the server's purchase record.</p>
+<h2>Creating a public page</h2>
+<p>If you confirm online sharing, the service receives the page title and the selected link titles and URLs, stores them and creates a public link. Anyone with the link can see or copy that content. The extension excludes your notes and other projects. By default it removes URL query strings and fragments. Review each title and address, since even the remaining text can be sensitive.</p>
+<p>The service has no self-service deletion button. To request removal, contact us with the public link. Deleting a local project or uninstalling the extension will not remove a published page. Local HTML and PNG export does not publish anything to this service.</p>
+<h2>Other connections and retention</h2>
+<p>When you request a link check and grant access, TabKeep contacts the selected sites directly to check their status. Restoring links opens those sites in Chrome. When you capture an offline page, the browser can save private content in an MHTML file. Local archive data is stored separately from JSON backups. Export important copies before uninstalling.</p>
+<p>Like other web services, the API receives connection information such as an IP address. It applies rate limits to some requests. Public pages and order records are separate from local browser data and have no automatic deletion schedule in this release. To request access, correction or removal, email us. We may need to verify the request and keep transaction records for payment or accounting obligations.</p>
+<h2>Your choices and contact</h2>
+<p>You can remove saved items, clear local statistics and history, change optional permissions in Chrome or uninstall the extension. Separately downloaded files must be managed on your device. The extension is not directed at children under 13. Policy revisions will appear on this page.</p>
+<p>Contact <a href="mailto:yjfos123@gmail.com">yjfos123@gmail.com</a>. Please do not send passwords, full license keys or payment card details.</p>
+</article>
+<hr>
+<article id="zh" lang="zh-CN">
+<h1>TabKeep 隐私政策</h1>
+<small>适用于 TabKeep 1.0.1 / 1.0.2 · 2026 年 12 月 27 日修订</small>
+<aside>标签项目库保存在你的设备上。保存、搜索、分类和恢复标签无需注册。在线激活、找回激活码和发布公开分享页均为可选功能，使用时会连接 api.yjfos.cc。</aside>
+<h2>设备上的数据</h2>
+<p>TabKeep 使用标签、窗口和分组信息保存和恢复项目。网页标题、网址、备注、快照、偏好设置、提醒、分类规则和使用统计保存在本机浏览器配置文件中。统计包括保存、恢复和跳过重复页面的次数。启用闲置归档后，插件会读取标签最近使用时间。使用统计不会上传。本版不含广告、第三方统计、云同步或 AI 整理。</p>
+<p>你可以授权导入书签、显示桌面阅读提醒或下载备份。导出的文件可能包含私人网址和备注，请妥善保管。</p>
+<h2>购买、在线激活和订单找回</h2>
+<p>打开购买链接会通过我们的服务和 PayPal 发起结账。支付资料由 PayPal 根据其隐私政策处理。为完成发码、售后和找回服务，订单系统会保存订单号、付款邮箱、产品、方案、购买记录和所发授权信息。插件内无需填写银行卡资料。</p>
+<p>选择在线激活时，TabKeep 将激活码发送至 api.yjfos.cc。服务端保存授权标识、方案、状态和激活时间等信息。插件在本机保存激活码和会话令牌，通常每天复核一次。续签令牌或复核年度授权时可能再次发送激活码。授权请求不附带网页标题、网址或项目。升级时不会自动上传原来已离线激活的授权码。</p>
+<p>找回激活码时，服务会收到你填写的付款邮箱和订单号。插件不会保存这两个输入项。退出本机在线授权会停止定期核验并移除本机授权凭据，不会取消订单或清除服务端的交易记录。</p>
+<h2>公开分享</h2>
+<p>确认创建公开分享页后，服务端会收到并保存分享页标题、所选网页标题和网址，生成任何持有链接的人都能打开和复制的页面。项目备注和其他项目不会随之上传。默认移除网址中的查询参数和片段。请检查每条标题和网址，剩余内容仍有可能包含隐私信息。</p>
+<p>本版没有自助撤回入口。需要删除公开页面时，请将分享链接发给我们。删除本机项目或卸载插件不会清除已发布的页面。单独导出 HTML 和 PNG 不会发布到服务端。</p>
+<h2>其他网络请求和保留期限</h2>
+<p>你主动检查链接并授权后，插件会直接请求所选站点。恢复网页时，Chrome 会访问对应站点。离线存档使用 MHTML 格式，可能包含私人内容，单独保存在浏览器数据库中，不包含在 JSON 备份内。卸载前请导出需要保留的文件。</p>
+<p>服务会收到 IP 地址等网络连接信息，部分接口按请求频率限流。本版的公开页面和订单记录独立于本机数据，没有设置自动删除期限。你可以通过邮件申请查阅、更正或删除。处理申请时可能需要核验身份，并可能因支付或记账要求保留必要的交易记录。</p>
+<h2>选择与联系</h2>
+<p>你可以删除已保存的内容、清空统计和历史、在 Chrome 中调整可选权限或卸载插件。已下载的文件需在设备上另行管理。插件不面向 13 岁以下儿童。政策修订会在本页面公布。</p>
+<p>联系邮箱为 <a href="mailto:yjfos123@gmail.com">yjfos123@gmail.com</a>。请勿发送密码、完整激活码或银行卡资料。</p>
+</article>
+<footer><a href="#en">Back to top · 返回顶部</a></footer>
+</main></body></html>
