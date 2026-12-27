@@ -1,29 +1,49 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PureHeader Privacy Policy</title>
-<style>body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.6;color:#222}h1{font-size:1.6em}h2{font-size:1.1em;margin-top:1.5em}.meta{color:#666;font-size:.9em}</style>
-</head>
-<body>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>PureHeader Privacy Policy · 隐私政策</title>
+<style>*{box-sizing:border-box}body{margin:0;font:16px/1.75 system-ui,"Microsoft YaHei",sans-serif;color:#293950;background:#fafbfe}main,nav{max-width:860px;margin:auto;padding:0 32px}nav{display:flex;align-items:center;gap:18px;min-height:84px;border-bottom:1px solid #dbe4f1;font-size:14px}nav strong{margin-right:auto;color:#17345e;font-size:21px;letter-spacing:-.7px}nav strong i{display:inline-grid;place-items:center;background:#2558de;color:white;border-radius:8px;width:31px;height:31px;font-style:normal;margin-right:8px}a{color:#164bc1;text-underline-offset:3px}article{padding:50px 0;border-bottom:1px solid #dbe4f1}h1,h2{color:#122746;line-height:1.32}h1{font-size:clamp(29px,5vw,42px);letter-spacing:-1px;margin:9px 0 24px}h2{font-size:21px;margin:32px 0 7px}p{margin:9px 0 15px}small{color:#4d6190;letter-spacing:.5px}aside{background:#eaf1ff;color:#173c80;padding:18px 22px;border-radius:12px}article[lang=zh-CN]{line-height:1.9}code{overflow-wrap:anywhere}footer{padding:26px 0 53px;font-size:14px}@media(max-width:580px){nav,main{padding-inline:18px}nav{gap:11px}}@media print{body{background:#fff}article[lang=zh-CN]{break-before:page}h2{break-after:avoid}}</style>
+</head><body><nav><strong><i>H</i>PureHeader</strong><a href="#en">English</a><a href="#zh">简体中文</a></nav>
+<main><article id="en"><small>PUREHEADER 1.0.1 &nbsp; / &nbsp; 27 DEC 2026</small>
 <h1>PureHeader Privacy Policy</h1>
-<p class="meta">Effective date: November 17, 2026. Contact: yjfos123@gmail.com</p>
-<p>PureHeader is a browser extension that modifies HTTP request and response headers per rules you define. This policy explains what it does — and does not do — with your data.</p>
-<h2>1. We collect nothing.</h2>
-<p>PureHeader does not collect, store, or transmit any personal data, browsing history, or browsing activity. The extension makes no network requests.</p>
-<h2>2. Your data stays local.</h2>
-<p>Profiles, rules, templates, and settings are stored only in your browser&rsquo;s local storage on your own device.</p>
-<h2>3. No account, no tracking.</h2>
-<p>No sign-up is required. There is no analytics SDK, no advertising, and no third-party tracker in the extension.</p>
-<h2>4. License activation is offline.</h2>
-<p>A Pro license code is verified locally inside the extension. No license data is sent to any server.</p>
-<h2>5. Future cloud sync (not in v0.1.3)</h2>
-<p>Cloud sync will be optional, off by default, and end-to-end encrypted &mdash; your configuration will be encrypted on your device before upload, and the server will only store ciphertext. This policy will be updated before sync ships.</p>
-<h2>6. Children.</h2>
-<p>The extension is a developer tool and is not directed at children under 13.</p>
-<h2>7. Changes.</h2>
-<p>If this policy changes, the new version will replace this text at the same URL and the extension&rsquo;s store listing will be updated.</p>
-<p class="meta">PureHeader is not affiliated with ModHeader. &ldquo;ModHeader import&rdquo; means it can read configuration files exported from ModHeader.</p>
-</body>
-</html>
+<aside>PureHeader lets you edit and test HTTP headers in Chrome. Local editing works without a PureHeader account. Online license actions, optional sharing and encrypted backups involve network services. This notice covers the Chrome extension.</aside>
+<h2>Rules and website access</h2>
+<p>When you open the popup, the extension can read the active tab’s URL to determine its origin, scope temporary rules and show available match information for that tab. Chrome applies enabled rules on permitted sites. Rules can include URLs, request methods, site filters and request or response header names and values. A matching outbound request can send your specified headers to the destination. Response changes apply in your browser. Recent rule identifiers and match times support diagnostics. The extension does not build a general browsing history.</p>
+<p>Site permissions are requested as needed. Advanced patterns can require access across HTTP and HTTPS sites. You can pause or remove rules and revoke permissions in Chrome. Use only sites you are authorized to test.</p>
+<h2>Local data and sensitive values</h2>
+<p>Profiles, preferences, configuration history and license state are stored in the browser profile. Temporary rules and unlocked vault values use browser session storage. The vault encrypts saved values on this device with a passphrase. It is designed to lock after 15 minutes. Browser sleep or delayed alarms can delay cleanup. Lock it manually when finished.</p>
+<p>Ordinary rules and private JSON exports can contain plain text. Recognized secrets are filtered from new history snapshots and sync copies, but custom headers, names and URLs can still reveal sensitive information. Keep secrets in the vault. The local history holds up to 20 earlier configurations subject to a size limit. Local tools process pasted headers, cURL and token examples in the browser. If selected and available, the rule assistant uses Chrome’s on-device model. Do not paste production credentials.</p>
+<h2>Sharing and optional backups</h2>
+<p>Share templates omit rule names, target URLs, header values and license data. Anyone with a complete link can read the header names, operations, methods and resource types. For a web share, the extension sends a generic page description and store link to <code>api.yjfos.cc</code>. It appends the template after <code>#data=</code> locally. That fragment is not included in the HTTP request to create or fetch the share page. The full address may still be recorded or forwarded by your browser or another recipient.</p>
+<p>You can choose to save a filtered snapshot through Chrome sync storage or, for connected Pro licenses, on <code>api.yjfos.cc</code>. Encryption happens locally with a separate passphrase before transfer. The backup excludes vault contents, temporary rules and license credentials. The service receives ciphertext, version information and a license association for Pro backups. Chrome sync depends on your Google account and Chrome settings. Neither option runs as a scheduled profile upload.</p>
+<h2>Purchase and license support</h2>
+<p>Purchases open an external PayPal checkout through <code>api.yjfos.cc</code>. PayPal handles payment details. The extension does not ask for card numbers. The licensing service processes order identifiers, payer email, product, purchase and license records to fulfill purchases and recover codes. A lookup sends the email and order ID you enter.</p>
+<p>Online activation sends the code and a random installation ID. The service issues a session token and records license and activation information, including a device identifier and activation time. The extension keeps the token and license status locally. Verification and server backups use that token. A prior local activation may remain on this device. Removing a local activation does not cancel a purchase.</p>
+<h2>Retention, controls and contact</h2>
+<p>Online requests expose connection information such as IP addresses to the receiving server and infrastructure. The service uses connection addresses to limit requests. Operational logs may be retained for security and troubleshooting. Local settings and rules remain until changed, removed or cleared. Browser sync copies can be cleared in the extension. Exported files, shared addresses, server records and copies on other devices are separate.</p>
+<p>Server backups are retained until replaced or deleted. Share pages can remain accessible to anyone with the link. We keep purchase and license records as needed for fulfillment, support, fraud prevention and applicable recordkeeping obligations. For access, correction, removal of a share page or server backup, or other privacy requests, contact <a href="mailto:yjfos123@gmail.com">yjfos123@gmail.com</a>. Supply only the minimum information needed to locate your record. Never email a password, token or payment card number.</p>
+<h2>Limited use</h2>
+<p>PureHeader’s use and transfer of information follow the Chrome Web Store User Data Policy, including its Limited Use requirements. We use data to operate and improve the described features. We do not sell it, use it for advertising, determine creditworthiness or make lending decisions. We restrict transfers and human access to what the policy permits for user-facing features, consented support, security or legal obligations. Changes to this notice will be posted at this address.</p>
+</article>
+<article id="zh" lang="zh-CN"><small>PUREHEADER 1.0.1 &nbsp; / &nbsp; 2026 年 12 月 27 日</small>
+<h1>PureHeader 隐私政策</h1>
+<aside>PureHeader 用于在 Chrome 中编辑和测试 HTTP 头。本地编辑无需注册 PureHeader 账号。在线授权、可选的网页分享和加密备份会使用网络服务。本说明适用于 Chrome 扩展。</aside>
+<h2>规则与网站访问</h2>
+<p>打开弹窗时，插件可以读取当前标签页的网址，识别站点来源、限定临时规则范围，并展示浏览器可提供的当前标签页规则命中信息。Chrome 在获准的网站上应用启用的规则。规则可包含网址、请求方法、站点筛选条件及请求头或响应头的名称和值。匹配的请求可能将你指定的头值发送到目标网站。响应头的修改在浏览器中生效。最近的规则标识和命中时间用于诊断。插件不会建立完整浏览历史档案。</p>
+<p>网站权限按需申请。高级模式可能需要覆盖所有 HTTP 和 HTTPS 网站的访问权限。你可以暂停或删除规则，也可以在 Chrome 中撤销权限。请只调试获得授权的网站。</p>
+<h2>本机存储与敏感值</h2>
+<p>配置、偏好、配置历史和授权状态保存在浏览器用户配置下。临时规则与解锁后的保险库值使用浏览器会话存储。保险库通过密码在本机加密保存的值，解锁后计划在 15 分钟时自动锁定。浏览器休眠或闹钟延迟可能推迟清理，使用后可主动上锁。</p>
+<p>普通规则和私有 JSON 导出文件可能含明文。新历史快照和同步副本会过滤程序识别的敏感值，自定义头、名称、网址仍可能包含敏感信息。请使用保险库存放密钥。历史最多保留 20 份旧配置，受容量限制。粘贴的 HTTP 头、cURL 和令牌示例在浏览器中解析。仅在你选择并且设备已具备相应能力时，规则助手才使用 Chrome 设备端模型。请勿输入生产环境凭据。</p>
+<h2>分享与自选备份</h2>
+<p>分享模板去掉规则名、目标网址、头值和授权信息。持有完整链接的人能读取头名称、操作、请求方法和资源类型。创建网页分享时，插件会向 <code>api.yjfos.cc</code> 发送通用说明和商店链接，再在本机将模板附加到 <code>#data=</code> 后。创建或打开分享页的 HTTP 请求不包含这段地址片段。浏览器和接收人仍可能记录或转发完整地址。</p>
+<p>你可主动将筛选后的配置快照保存到 Chrome 同步存储，或在连接 Pro 授权后将其备份到 <code>api.yjfos.cc</code>。传输前会在本机使用独立密码加密。备份排除保险库内容、临时规则和授权凭据。Pro 服务会处理密文、版本及对应的授权关联信息。Chrome 同步取决于 Google 账号与浏览器设置。两种方式都不会定时上传配置。</p>
+<h2>购买和授权支持</h2>
+<p>购买时经由 <code>api.yjfos.cc</code> 打开 PayPal 外部结账页，支付详情由 PayPal 处理。插件内无需填写银行卡号。授权服务处理订单号、付款邮箱、商品、购买及授权记录，用于履行订单和找回授权码。查询时会发送你填写的付款邮箱和订单号。</p>
+<p>在线激活会发送激活码和随机安装标识。服务端返回会话令牌，记录授权和激活信息，包括设备标识与激活时间。插件在本机保存令牌和授权状态。核验授权、使用服务端备份时会发送该令牌。旧版本地授权可能继续保存在设备上。取消本机激活不会取消购买。</p>
+<h2>保存、管理与联系</h2>
+<p>使用在线功能时，接收服务及其基础设施能看到 IP 地址等连接信息。服务端会使用连接来源地址限制请求频率。为保障安全、排查故障，服务可能保留运行日志。本地规则和设置保留至更改、删除或清除。可在插件中清除 Chrome 同步副本。导出的文件、已发送的地址、服务器记录及其他设备上的副本需要另行处理。</p>
+<p>服务器备份保留至被替换或删除。持有分享页链接的人可能持续访问该页面。购买与授权记录按订单履行、客户支持、防范欺诈以及适用的记录保存义务所需保留。如需查询、更正、删除分享页或服务器备份，以及提出其他隐私请求，请联系 <a href="mailto:yjfos123@gmail.com">yjfos123@gmail.com</a>。请仅提供定位记录所必需的信息，不要通过邮件发送密码、令牌或银行卡号。</p>
+<h2>有限使用</h2>
+<p>PureHeader 使用和转移信息时遵守 Chrome 应用商店用户数据政策及其中的有限使用要求。我们将数据用于提供和改进上述功能，不出售数据，不用于广告、信用评估或贷款决策。数据转移和人工访问仅限于政策允许的情况，包括提供面向用户的功能、经同意的支持、安全保障或履行法律义务。本说明变更后会在此地址发布。</p></article>
+<footer><a href="#en">English ↑</a> &nbsp; · &nbsp; <a href="#zh">简体中文 ↑</a> &nbsp; · &nbsp; PureHeader</footer></main></body></html>
